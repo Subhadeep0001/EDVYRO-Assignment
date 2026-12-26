@@ -26,3 +26,12 @@ Trust Boundary: Between Login Page and Server, because user data enters the syst
 - Only admin can change marks
 - Regular database backup
 - Limit login attempts to stop brute force
+
+
+##DataFlow Diagram
+```mermaid
+flowchart LR
+    Student --> LoginPage[Login Page]
+    LoginPage --> Server
+    Server --> Database
+```
